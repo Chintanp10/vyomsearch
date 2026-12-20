@@ -1,0 +1,54 @@
+{
+"files": {
+"input_file": "companies_with_website.xlsx",
+"output_file": "companies_final.xlsx",
+"state_file": "run_state.json"
+},
+"columns": {
+"cin": "CIN",
+"company_name": "CompanyName",
+"address": "Registered_Office_Address",
+"state": "CompanyStateCode"
+},
+"execution": {
+"batch_size_per_run": 6,
+"append_mode": true,
+"skip_already_searched": true,
+"retry_not_found": false,
+"reset_when_all_done": false
+},
+"search": {
+"provider": "auto",
+"query_pause_seconds_serper": 0.25,
+"query_pause_seconds_ddg": 3.0,
+"delay_between_companies_ddg_min": 3.0,
+"delay_between_companies_ddg_max": 6.0,
+"max_website_check_links": 6,
+"enable_domain_guessing": true,
+"cin_only_attempt1": false
+},
+"cleanup": {
+"remove_shared_directory_domains": true,
+"shared_domain_threshold": 3
+},
+"output_columns": {
+"keep_input_columns": true,
+"Website": true,
+"Website Confidence": true,
+"Website Evidence": true,
+"Website Attempt": true,
+"Website Searched": true,
+"LinkedIn URL": true,
+"LinkedIn Source": true,
+"LinkedIn Confidence": true,
+"LinkedIn Searched": true,
+"All Directors (MCA)": true,
+"Person Name": true,
+"Person LinkedIn URL": true,
+"Person Role": true,
+"Person Confidence": true,
+"Person Source": true,
+"Proof": true,
+"Person Searched": true
+}
+}
